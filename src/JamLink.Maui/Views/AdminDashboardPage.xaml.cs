@@ -6,6 +6,11 @@ public partial class AdminDashboardPage : ContentPage
 {
     private readonly AdminDashboardViewModel viewModel;
 
+    public AdminDashboardPage()
+        : this(AppServices.GetRequiredService<AdminDashboardViewModel>())
+    {
+    }
+
     public AdminDashboardPage(AdminDashboardViewModel viewModel)
     {
         InitializeComponent();

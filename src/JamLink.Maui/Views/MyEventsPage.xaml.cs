@@ -6,6 +6,11 @@ public partial class MyEventsPage : ContentPage
 {
     private readonly MyEventsViewModel viewModel;
 
+    public MyEventsPage()
+        : this(AppServices.GetRequiredService<MyEventsViewModel>())
+    {
+    }
+
     public MyEventsPage(MyEventsViewModel viewModel)
     {
         InitializeComponent();

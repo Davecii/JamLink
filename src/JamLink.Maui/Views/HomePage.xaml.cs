@@ -6,6 +6,11 @@ public partial class HomePage : ContentPage
 {
     private readonly HomeViewModel viewModel;
 
+    public HomePage()
+        : this(AppServices.GetRequiredService<HomeViewModel>())
+    {
+    }
+
     public HomePage(HomeViewModel viewModel)
     {
         InitializeComponent();
