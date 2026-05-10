@@ -1,0 +1,42 @@
+## .NET
+bin/
+obj/
+TestResults/
+artifacts/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+## Build output
+*.app
+*.apk
+*.aab
+*.ipa
+*.pkg
+*.msix
+*.msixbundle
+
+## MAUI / platform tooling
+Platforms/Android/Resources/values/strings.xml.bak
+*.keystore
+*.mobileprovision
+*.p12
+*.cer
+*.key
+
+## IDEs
+.vs/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Local configuration
+appsettings.json
+*.local.json
