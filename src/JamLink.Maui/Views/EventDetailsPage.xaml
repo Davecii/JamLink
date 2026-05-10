@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="JamLink.Maui.Views.EventDetailsPage"
+             Title="Event details">
+    <ScrollView>
+        <VerticalStackLayout Padding="18" Spacing="12">
+            <Label Text="{Binding SelectedEvent.Title}" FontSize="24" FontAttributes="Bold" />
+            <Label Text="{Binding SelectedEvent.Description}" />
+            <Label Text="{Binding SelectedEvent.Venue.Name}" />
+            <Label Text="{Binding SelectedEvent.SessionType.Name}" />
+            <Label Text="{Binding SelectedEvent.ApprovedParticipantCount, StringFormat='Approved: {0}'}" />
+            <Editor Placeholder="Why do you want to join?" HeightRequest="100" Text="{Binding Motivation}" />
+            <Button Text="Apply to join" Command="{Binding ApplyCommand}" />
+            <Label Text="{Binding ErrorMessage}" TextColor="DarkRed" />
+            <Label Text="Applications" FontAttributes="Bold" />
+            <CollectionView ItemsSource="{Binding Participations}">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Label Text="{Binding UserDisplayName, StringFormat='{0}'}" />
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
