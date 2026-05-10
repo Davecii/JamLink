@@ -18,4 +18,10 @@
     <Using Include="Xunit" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Compile Include="..\..\src\JamLink.Maui\Dtos\**\*.cs" LinkBase="Dtos" />
+    <Compile Include="..\..\src\JamLink.Maui\Models\**\*.cs" LinkBase="Models" />
+    <Compile Include="..\..\src\JamLink.Maui\Services\**\*.cs" LinkBase="Services" />
+  </ItemGroup>
+
 </Project>
